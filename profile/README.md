@@ -14,13 +14,13 @@
 
 **Willkommen in der GitHub-Organisation der GAMING GILDE!**
 
-Wir sind eine junge Gaming-Community aus Deutschland. In dieser Organisation entwickeln und pflegen wir die technischen Projekte rund um unsere Community, unsere Websites und unseren Minecraft-Server **Minecraft Gilde**.
+Wir sind eine junge Gaming-Community aus Deutschland. In dieser Organisation entwickeln und pflegen wir die technischen Projekte rund um unsere Community, unsere Websites und unseren Minecraft-Server.
 
 ## 🎮 Was hier entsteht
 
 Diese GitHub-Organisation ist der technische Maschinenraum der GAMING GILDE. Hier landen Projekte, die unsere Community sichtbar, spielbar und wartbar machen:
 
-- Websites für die GAMING GILDE und die Minecraft Gilde
+- Websites für die GAMING GILDE
 - Tools für Serverbetrieb, Backups und Updates
 - Minecraft-Plugins für eigene Features und Moderation
 - Importer, APIs und Datenverarbeitung für Statistiken und Leaderboards
@@ -38,11 +38,9 @@ Diese GitHub-Organisation ist der technische Maschinenraum der GAMING GILDE. Hie
 | [minecraft-backup-tools](https://github.com/GAMINGGILDE/minecraft-backup-tools) | Skripte und Tools für Server-Backups |
 | [minecraft-jar-updater](https://github.com/GAMINGGILDE/minecraft-jar-updater) | Tool zum automatischen Aktualisieren der Server-JAR |
 
-## ⛏️ Minecraft Gilde
+## ⛏️ Minecraft
 
-Die **Minecraft Gilde** ist unser Minecraft-Projekt innerhalb der GAMING GILDE. Viele Repositories in dieser Organisation drehen sich darum, den Server stabil zu betreiben, Features umzusetzen, Abläufe zu automatisieren und Spielerdaten sinnvoll aufzubereiten.
-
-Mehr Infos findest du auf [minecraft-gilde.de](https://minecraft-gilde.de).
+Unser Minecraft-Projekt innerhalb der GAMING GILDE. Viele Repositories in dieser Organisation drehen sich darum, den Server stabil zu betreiben, Features umzusetzen, Abläufe zu automatisieren und Spielerdaten sinnvoll aufzubereiten.
 
 ## 🤝 Mitmachen
 
@@ -51,6 +49,5 @@ Du interessierst dich für unsere Community oder möchtest sehen, woran wir arbe
 Bei Fragen, Ideen oder Hinweisen erreichst du uns über:
 
 - Website: [gaming-gilde.org](https://gaming-gilde.org)
-- Minecraft Gilde: [minecraft-gilde.de](https://minecraft-gilde.de)
 - Discord: [discord.gaming-gilde.org](https://discord.gaming-gilde.org)
 - E-Mail: [admin@gaming-gilde.org](mailto:admin@gaming-gilde.org)
